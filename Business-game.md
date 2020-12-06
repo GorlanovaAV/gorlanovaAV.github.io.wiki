@@ -44,7 +44,7 @@
 
 #### 1.4.2 [landing page](https://github.com/stankin/oop-app/tree/master/milenchiki)
 
-#### 1.4.3 [пользовательская история (https://github.com/stankin/oop-app/issues)]() 
+#### 1.4.3 [пользовательская история (ссылка на issues)](https://github.com/stankin/oop-app/issues) 
 - **Кто:** все студенты потока
 - **Роль:** студент
 - **Хочу:** получить калькулятор
